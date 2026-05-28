@@ -1,0 +1,6 @@
+{
+  "name": "Supernoni",
+  "description": "Landing page bertenaga untuk promosi Supernoni - Ekstrak Mengkudu & Akar Bajakah",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
